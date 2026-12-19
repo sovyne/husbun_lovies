@@ -1,0 +1,341 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#100b0d">
+    <meta name="description" content="A little digital world made just for Val.">
+
+    <title>V. Archive — A Little World for Val</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- INTRODUCTION SCREEN -->
+    <section id="welcome-screen" class="welcome-screen">
+
+        <div class="welcome-content">
+
+            <span class="eyebrow">A LITTLE SOMETHING FOR YOU</span>
+
+            <div class="welcome-image-frame">
+                <img
+                    src="assets/images/welcome-ivan.jpg"
+                    alt="Ivan and Till"
+                    class="welcome-image"
+                >
+                <span class="image-caption">a little piece of our universe ♡</span>
+            </div>
+
+            <h1>hey, val.</h1>
+
+            <p class="welcome-message">
+                i made something for you ♡
+            </p>
+
+            <button id="start-button" class="pixel-button">
+                [ START ]
+            </button>
+
+            <span class="welcome-footer">
+                MADE WITH LOVE · ISSUE NO. 001
+            </span>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN JOURNAL -->
+    <main id="journal" class="journal hidden">
+
+        <header class="site-header">
+
+            <button class="brand" data-page="home">
+                V. ARCHIVE<span>♡</span>
+            </button>
+
+            <span class="header-label">ISSUE NO. 001</span>
+
+            <button class="home-button" id="welcome-button">
+                INTRO ↗
+            </button>
+
+        </header>
+
+
+        <!-- NAVIGATION -->
+        <nav class="navigation" aria-label="Main navigation">
+
+            <button class="nav-link active" data-page="home">
+                HOME
+            </button>
+
+            <button class="nav-link" data-page="universe">
+                UNIVERSE
+            </button>
+
+            <button class="nav-link" data-page="letter">
+                LETTER
+            </button>
+
+            <button class="nav-link" data-page="playlist">
+                PLAYLIST
+            </button>
+
+            <button class="nav-link" data-page="gallery">
+                GALLERY
+            </button>
+
+        </nav>
+
+
+        <!-- HOME PAGE -->
+        <section id="home" class="page active-page">
+
+            <div class="hero-section">
+
+                <span class="eyebrow">PERSONAL ARCHIVE · EST. 2026</span>
+
+                <h2>
+                    a little world,<br>
+                    <span>just for you.</span>
+                </h2>
+
+                <p>
+                    some things, some memories, some songs,
+                    and little pieces of you that i wanted
+                    to keep somewhere.
+                </p>
+
+                <button class="text-link" data-page="universe">
+                    EXPLORE THE ARCHIVE →
+                </button>
+
+            </div>
+
+            <div class="home-divider">
+                <span>✳</span>
+                <span>COLLECTED WITH AFFECTION</span>
+                <span>✳</span>
+            </div>
+
+            <div class="home-grid">
+
+                <article class="home-card" data-page="universe">
+                    <span class="card-number">01 / COLLECTION</span>
+                    <h3>our little universe</h3>
+                    <p>things that remind me of you.</p>
+                    <span class="card-arrow">↗</span>
+                </article>
+
+                <article class="home-card" data-page="letter">
+                    <span class="card-number">02 / PERSONAL</span>
+                    <h3>a letter for you</h3>
+                    <p>something i've been wanting to say.</p>
+                    <span class="card-arrow">↗</span>
+                </article>
+
+                <article class="home-card" data-page="playlist">
+                    <span class="card-number">03 / SOUNDTRACK</span>
+                    <h3>our playlist</h3>
+                    <p>songs that make me think of you.</p>
+                    <span class="card-arrow">↗</span>
+                </article>
+
+                <article class="home-card" data-page="gallery">
+                    <span class="card-number">04 / PHOTOGRAPHS</span>
+                    <h3>little moments</h3>
+                    <p>a collection worth keeping.</p>
+                    <span class="card-arrow">↗</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- UNIVERSE PAGE -->
+        <section id="universe" class="page">
+
+            <div class="page-heading">
+                <span class="eyebrow">01 / COLLECTION</span>
+                <h2>our little <span>universe.</span></h2>
+                <p>little things that somehow remind me of you.</p>
+            </div>
+
+            <div class="universe-grid">
+
+                <article class="universe-card">
+                    <span class="card-number">01</span>
+                    <h3>the open road</h3>
+                    <p>for the love of motorcycles and everything that comes with them.</p>
+                    <span class="decoration">↗</span>
+                </article>
+
+                <article class="universe-card">
+                    <span class="card-number">02</span>
+                    <h3>ibanny & tillbun</h3>
+                    <p>two little characters that deserve their own place here.</p>
+                    <span class="decoration">♡</span>
+                </article>
+
+                <article class="universe-card">
+                    <span class="card-number">03</span>
+                    <h3>little things</h3>
+                    <p>the random things that make me think of you.</p>
+                    <span class="decoration">✳</span>
+                </article>
+
+                <article class="universe-card">
+                    <span class="card-number">04</span>
+                    <h3>my favourite person</h3>
+                    <p>a collection of things i appreciate about you.</p>
+                    <span class="decoration">♡</span>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LETTER PAGE -->
+        <section id="letter" class="page">
+
+            <div class="page-heading">
+                <span class="eyebrow">02 / PERSONAL CORRESPONDENCE</span>
+                <h2>a letter <span>for you.</span></h2>
+                <p>something written with you in mind.</p>
+            </div>
+
+            <article class="letter-paper">
+
+                <span class="letter-date">TO: VAL · FROM: SOMEONE WHO ADORES YOU</span>
+
+                <h3>dear val,</h3>
+
+                <p>
+                    i've been wanting to make something
+                    that feels a little more personal.
+                    something that you can come back to
+                    whenever you want.
+                </p>
+
+                <p>
+                    this little archive is a collection
+                    of things that remind me of you,
+                    things i wanted to share, and
+                    things i wanted you to know.
+                </p>
+
+                <p>
+                    <!-- YOUR PERSONAL LETTER GOES HERE -->
+                    there's still so much i want to say...
+                </p>
+
+                <p class="letter-signature">
+                    with love,<br>
+                    yours ♡
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- PLAYLIST PAGE -->
+        <section id="playlist" class="page">
+
+            <div class="page-heading">
+                <span class="eyebrow">03 / SOUNDTRACK</span>
+                <h2>songs for <span>you.</span></h2>
+                <p>a few songs that have a little piece of you in them.</p>
+            </div>
+
+            <div class="playlist-container">
+
+                <div class="playlist-intro">
+                    <span>NOW COLLECTING</span>
+                    <h3>the val playlist ♡</h3>
+                    <p>a soundtrack for our little world.</p>
+                </div>
+
+                <!-- REPLACE THESE WITH YOUR SONGS -->
+                <a class="song-item" href="#" target="_blank" rel="noopener">
+                    <span>01</span>
+                    <span class="song-name">song title</span>
+                    <span class="song-artist">artist name</span>
+                    <span>↗</span>
+                </a>
+
+                <a class="song-item" href="#" target="_blank" rel="noopener">
+                    <span>02</span>
+                    <span class="song-name">song title</span>
+                    <span class="song-artist">artist name</span>
+                    <span>↗</span>
+                </a>
+
+                <a class="song-item" href="#" target="_blank" rel="noopener">
+                    <span>03</span>
+                    <span class="song-name">song title</span>
+                    <span class="song-artist">artist name</span>
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- GALLERY PAGE -->
+        <section id="gallery" class="page">
+
+            <div class="page-heading">
+                <span class="eyebrow">04 / PHOTOGRAPH COLLECTION</span>
+                <h2>little <span>moments.</span></h2>
+                <p>some things are just too lovely to leave uncollected.</p>
+            </div>
+
+            <div class="gallery-grid">
+
+                <figure class="gallery-item">
+                    <img src="assets/images/welcome-ivan.jpg" alt="Ivan and Till">
+                    <figcaption>01 — a little favourite ♡</figcaption>
+                </figure>
+
+                <figure class="gallery-item gallery-placeholder">
+                    <div>YOUR PHOTO HERE</div>
+                    <figcaption>02 — a memory</figcaption>
+                </figure>
+
+                <figure class="gallery-item gallery-placeholder">
+                    <div>YOUR PHOTO HERE</div>
+                    <figcaption>03 — another favourite</figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+
+            <span>V. ARCHIVE · 2026</span>
+
+            <span>MADE WITH LOVE, JUST FOR VAL ♡</span>
+
+            <button data-page="home">BACK TO TOP ↑</button>
+
+        </footer>
+
+    </main>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
